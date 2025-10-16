@@ -1,4 +1,5 @@
 Welcome to the mimi wiki!
+``` css
 @charset "utf-8";
 /* CSS Document */
 
@@ -45,3 +46,4 @@ body{
 	display:flex;
 	
 	}
+```
