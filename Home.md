@@ -47,3 +47,23 @@ body{
 	
 	}
 ```
+``` html
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>无标题文档</title>
+<link href="css/style.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+<div id="father">
+<div id="header"></div>
+<div id="left"></div>
+<div id="main"></div>
+<div id="right"></div>
+<div id="footer"></div>
+</div>
+</body>
+</html>
+```
